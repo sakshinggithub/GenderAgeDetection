@@ -84,3 +84,6 @@ env/
 
 # log files
 *.log
+
+# specific local virtualenv
+.venv312/
