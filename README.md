@@ -67,6 +67,24 @@ git branch -M main
 git push -u origin main
 ```
 
+Included sample dataset
+-----------------------
+
+This repository includes a tiny sample of face images in `dataset_sample/` so you can run the app locally without downloading the full dataset. The full UTKFace-style dataset is large — download it from a trusted mirror and extract the images into `dataset/`.
+
+Recommended download sources:
+
+- GitHub mirror (static host): https://susanqq.github.io/UTKFace/
+- Kaggle mirror (requires login): https://www.kaggle.com/datasets/jangedoo/utkface-new
+
+After downloading, extract images into `dataset/` and run the training or app as described above. Do NOT commit the full `dataset/` to this repository; use GitHub LFS or external storage if you need to share the dataset.
+
+Quick check after placing images:
+
+```powershell
+ls dataset | Select-Object -First 10
+```
+
 Troubleshooting
 - If TensorFlow is not installed, the app shows a helpful message and suggests using `run_app.bat` or `run_app.ps1` that point to a pre-created `.venv312` environment.
 - If the app cannot find faces in images, try better lighting or frontal faces.
